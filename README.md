@@ -24,9 +24,51 @@
 
 ## Ekran Görüntüleri
 
-| Giriş | Yarışmalar | Yarışma Detayı | Sertifikalar | Ayarlar |
-| --- | --- | --- | --- | --- |
-| ![Giriş](docs/screenshots/login-dark.jpg) | ![Yarışmalar](docs/screenshots/competitions-dark.jpg) | ![Yarışma Detayı](docs/screenshots/detail-dark.jpg) | ![Sertifikalar](docs/screenshots/certificates-dark.jpg) | ![Ayarlar](docs/screenshots/settings-dark.jpg) |
+### Koyu Tema
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Giriş</th>
+      <th align="center">Yarışmalar</th>
+      <th align="center">Yarışma Detayı</th>
+      <th align="center">Sertifikalar</th>
+      <th align="center">Ayarlar</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><img src="docs/screenshots/login-dark.jpg" width="150" alt="Giriş — Koyu Tema" /></td>
+      <td align="center"><img src="docs/screenshots/competitions-dark.jpg" width="150" alt="Yarışmalar — Koyu Tema" /></td>
+      <td align="center"><img src="docs/screenshots/detail-dark.jpg" width="150" alt="Yarışma Detayı — Koyu Tema" /></td>
+      <td align="center"><img src="docs/screenshots/certificates-dark.jpg" width="150" alt="Sertifikalar — Koyu Tema" /></td>
+      <td align="center"><img src="docs/screenshots/settings-dark.jpg" width="150" alt="Ayarlar — Koyu Tema" /></td>
+    </tr>
+  </tbody>
+</table>
+
+### Açık Tema
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Giriş</th>
+      <th align="center">Yarışmalar</th>
+      <th align="center">Yarışma Detayı</th>
+      <th align="center">Sertifikalar</th>
+      <th align="center">Ayarlar</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><img src="docs/screenshots/login-light.jpg" width="150" alt="Giriş — Açık Tema" /></td>
+      <td align="center"><img src="docs/screenshots/competitions-light.jpg" width="150" alt="Yarışmalar — Açık Tema" /></td>
+      <td align="center"><img src="docs/screenshots/detail-light.jpg" width="150" alt="Yarışma Detayı — Açık Tema" /></td>
+      <td align="center"><img src="docs/screenshots/certificates-light.jpg" width="150" alt="Sertifikalar — Açık Tema" /></td>
+      <td align="center"><img src="docs/screenshots/settings-light.jpg" width="150" alt="Ayarlar — Açık Tema" /></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Gereksinimler
 
